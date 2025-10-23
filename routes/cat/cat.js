@@ -25,7 +25,7 @@ router.get('/:broj', (req, res, next) => {
     lista.push(catFacts.random());
   }
   
-  res.render("cat", {
+  res.render("cat-list", {
     listaObjekata: JSON.stringify(lista)
   })
 })
