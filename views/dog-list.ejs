@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Dog Lista</title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body>
+    <% const listData = JSON.parse(listaObjekata) %>
+    <% for(let i = 0; i < listData.length; i++) { %>
+      <p><%= listData[i] %></p>
+    <% } %>
+  </body>
+</html>

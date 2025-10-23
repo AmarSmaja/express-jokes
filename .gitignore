@@ -1,0 +1,52 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnpm-debug.log
+
+# Logs
+logs
+*.log
+logs/**/*.log
+
+# Build output
+dist/
+build/
+out/
+coverage/
+.cache/
+.tmp/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+jest-cache/
+jest-test-results.json
+
+# Misc
+*.bak
+*.tmp
+*.orig
+
+# TypeScript
+*.tsbuildinfo
+
+# Optional: ignore generated docs or API
+docs/
