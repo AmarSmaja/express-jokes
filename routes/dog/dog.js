@@ -13,7 +13,7 @@ router.get('/:count', (req, res) => {
   let count = Number(req.params.count)
 
   if(count > 50 || count < 0) {
-    res.redirect("/")
+    return res.redirect("/")
   }
   
   lista = []

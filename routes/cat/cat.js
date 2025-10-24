@@ -9,14 +9,13 @@ router.get('/', function(req, res, next) {
   res.render('cat', {
     fact: JSON.stringify(catFacts.random())
   });
-  next();
 });
 
 router.get('/:broj', (req, res, next) => {
   let broj = Number(req.params.broj);
 
   if(broj > 50 || broj < 0) {
-    res.redirect("/")
+    return res.redirect("/")
   }
 
   lista = [];
